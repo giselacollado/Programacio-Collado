@@ -4,6 +4,7 @@ Projectes de l'assignatura de 1r de Batxillerat - ✮⋆˙ 𝔼𝕝 ℂ𝕒𝕝�
 Nom - ꧁༒☬ 𝔊𝔦𝔰𝔢𝔩𝔞☬༒꧂
 Cognoms - ✨Collado Fenrández✨
 Classe - 1r A
+
 Modalitat - Tecnològic🦾
 
 ⋆｡°✩ 𝒫𝓇ℯ𝓈ℯ𝓃𝓉𝒶𝒸𝒾ℴ✩°｡⋆
