@@ -8,4 +8,6 @@ Modalitat - Tecnològic🦾
 
 Presentació:
 M'agradaria acabar aquesta asignatura havent aprés els fonament de la programació, el bàsic. UwU ;D :V 
+
+
 ![alt text](eren.jpg)
