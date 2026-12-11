@@ -11,7 +11,7 @@ Modalitat - Tecnològic🦾
 M'agradaria acabar aquesta asignatura havent aprés els fonament de la programació, el bàsic. UwU ;D :V 
 
 Programes:
-<a href="https://pyscript.com/@giselacollado/late-brook/latest?files=main.py,index.html" target="_blank" rel="noopener noreferrer">𝓜𝓪𝓽𝓮𝓻𝓜𝓲𝓷𝓭</a>
+<a href="https://giselacollado.pyscriptapps.com/late-brook/latest/" target="_blank" rel="noopener noreferrer">𝓜𝓪𝓽𝓮𝓻𝓜𝓲𝓷𝓭</a>
 
 
 ![alt text](eren.jpg)
