@@ -12,5 +12,3 @@ M'agradaria acabar aquesta asignatura havent aprés els fonament de la programac
 
 Programes:
 <a href="https://giselacollado.pyscriptapps.com/late-brook/latest/" target="_blank" rel="noopener noreferrer">𝓜𝓪𝓽𝓮𝓻𝓜𝓲𝓷𝓭</a>
-
-
