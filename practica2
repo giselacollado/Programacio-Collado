@@ -1,0 +1,14 @@
+numeros=[12, 7, 5, 20, 33, 8, 14, 9]
+
+suma_parells=0
+comptador_senars=0
+
+for n in numeros:
+    if n%2==0:
+        print("Parell trobat: " + str(n))
+        suma_parells += n
+    else:
+        comptador_senars +=1
+
+print("La suma dels parells és: " + str(suma_parells))
+print("Total de números senars: " + str(comptador_senars))

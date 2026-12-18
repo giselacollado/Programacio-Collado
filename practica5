@@ -1,0 +1,10 @@
+edat=int(input("Edat: "))
+alcada=int(input("Alçada en cm: "))
+resposta=input("Tens problemes cardíacs? (si/no): ").strip().lower()
+
+te_problemes = resposta == "si"
+
+if edat >= 12 and alcada > 140 and not te_problemes:
+    print("Pots pujar!")
+else:
+    print("No compleixes els requisits.")

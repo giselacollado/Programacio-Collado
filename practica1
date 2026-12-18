@@ -1,10 +1,10 @@
-m=input('Nom: ')
+n=input('Nom: ')
 e=input('Quantes entrades vols? ')
 p=input('Preu per entrada: ')
-ct=int(e)*int(p)
+total=int(e)*int(p)
 if (int(e)>=4):
     print('Descompte aplicat!')
-    print('Hola', m, ', el total a pagar és:', int(ct)-5, 'euros')
+    print('Hola', n, ', el total a pagar és:', int(total)-5, 'euros')
 else:
     print('Sense descompte.')
-    print('Hola',m, ', el total a pagar és:', int(ct), 'euros')
+    print('Hola',n, ',el total a pagar és:', int(total), 'euros')
