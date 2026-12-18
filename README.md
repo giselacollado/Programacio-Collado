@@ -14,4 +14,3 @@ Programes:
 <a href="https://giselacollado.pyscriptapps.com/late-brook/latest/" target="_blank" rel="noopener noreferrer">𝓜𝓪𝓽𝓮𝓻𝓜𝓲𝓷𝓭</a>
 
 
-![alt text](eren.jpg)
